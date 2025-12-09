@@ -1,6 +1,6 @@
 # ERC Standards Deep Dive
 
-Comprehensive implementation and testing suite for major Ethereum token standards. A 10-day challenge exploring ERC-20, ERC-721, ERC-1155, ERC-4626, and more - with deep focus on edge cases, security considerations, and best practices.
+Comprehensive implementation and testing suite for major Ethereum token standards, exploring ERC-20, ERC-721, ERC-1155, ERC-4626, and more - with deep focus on edge cases, security considerations, and best practices.
 
 ## 🎯 Project Overview
 
